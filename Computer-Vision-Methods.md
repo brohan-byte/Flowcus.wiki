@@ -60,7 +60,7 @@ Object detection allows the system to detect and track the positions of key obje
 
 By tracking the location of the user's hand relative to the phone or notebook, object detection helps Flowcus differentiate between writing in a notebook (a productive task) and using a phone (a potential distraction). This makes it easier to send alerts when the user is distracted.
 
-<img width="739" alt="image" src="https://github.com/user-attachments/assets/5362de1c-6ecb-40cb-9975-6fb8d474c846" />
+<img width="622" alt="image" src="https://github.com/user-attachments/assets/10726bb2-6dfc-4b5f-9bdc-8b18d81f9979" />
 
 For Flowcus, we'll be using the TensorFlow Object Detection API, the documentation for which can be found [here](https://github.com/tensorflow/models/blob/master/research/object_detection/README.md)
 
