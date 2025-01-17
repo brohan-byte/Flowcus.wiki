@@ -39,3 +39,29 @@ In the example above, I was looking at my phone, which was outside the camera’
 Flowcus uses Google Mediapipe for pose estimation, the documentation for which can be found [here](https://ai.google.dev/edge/mediapipe/solutions/guide)
 
 
+
+
+
+
+
+
+
+
+
+
+## Object Detection 
+
+Object detection is a computer vision technique used to identify and locate objects within an image or video
+
+![image](https://github.com/user-attachments/assets/83f2f315-765c-4634-8de4-dc04879be657)
+
+
+Object detection allows the system to detect and track the positions of key objects on the desk, such as the phone and notebook. By knowing where these objects are, Flowcus can identify when the user is interacting with them, providing context for potential distractions.
+
+By tracking the location of the user's hand relative to the phone or notebook, object detection helps Flowcus differentiate between writing in a notebook (a productive task) and using a phone (a potential distraction). This makes it easier to send alerts when the user is distracted.
+
+<img width="739" alt="image" src="https://github.com/user-attachments/assets/5362de1c-6ecb-40cb-9975-6fb8d474c846" />
+
+For Flowcus, we'll be using the TensorFlow Object Detection API, the documentation for which can be found [here](https://github.com/tensorflow/models/blob/master/research/object_detection/README.md)
+
+
