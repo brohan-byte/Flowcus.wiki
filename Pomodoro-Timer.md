@@ -1,5 +1,3 @@
-## Pomodoro Timer
-
 Flowcus is based on the popular Pomodoro learning technique, which helps improve productivity and time management. This method involves working in focused 25-minute sessions, followed by short 5-minute breaks. After completing four cycles, a longer break of 10-15 minutes is taken before repeating the process.
 
 ![Pomodoro](https://bharatividyapeethonline.com/wp-content/uploads/2024/04/Picture2.png)
