@@ -9,4 +9,6 @@ In our project, gaze tracking plays a crucial role in several ways:
  - It allows the application to detect whether the user is actively looking at the screen and, if so, whether they are focusing on relevant areas. This helps determine if the user is staying engaged or getting distracted.  
  - If the user looks away from the screen—such as when checking their phone—the gaze tracker will no longer receive a visual feed to process. This data is then analyzed alongside pose estimation and object detection systems to assess whether the user is distracted.
 
+![heat map](https://measuringu.com/images/heat-map-et.jpg)
+
 This project uses the GazeCloud API, the documentation for which can be found [here](https://gazerecorder.com/gazecloudapi/)
