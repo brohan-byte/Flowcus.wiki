@@ -12,3 +12,30 @@ In our project, gaze tracking plays a crucial role in several ways:
 ![heat map](https://measuringu.com/images/heat-map-et.jpg)
 
 This project uses the GazeCloud API, the documentation for which can be found [here](https://gazerecorder.com/gazecloudapi/)
+
+
+
+
+
+
+
+
+
+
+## Pose Estimation
+
+Pose estimation is a computer vision technique that detects and tracks key points on the human body (such as the head, shoulders, and hands) to determine body posture and movement. It helps identify physical actions, such as looking down or turning away.
+
+![Pose Estimation](https://indatalabs.com/wp-content/uploads/2020/05/pose-estimation-project-f.png)
+
+Pose estimation plays a crucial role in distraction detection, especially when identifying key objects like a phone or a notebook, which can indicate whether the user is engaged or distracted.
+
+For example, if neither a phone nor a notebook is visible within the camera’s field of view, gaze tracking alone can determine whether the user is looking at the screen. However, pose estimation helps further refine this detection by analyzing the user's head position. If the system detects a downward head tilt or an unusual posture, it can infer potential distractions and trigger an alert.
+
+<img width="1284" alt="image" src="https://github.com/user-attachments/assets/49a87282-a9f6-4c23-852a-d75ba7e7a8b4" />
+
+In the example above, I was looking at my phone, which was outside the camera’s field of view. By analyzing facial key points relative to other body key points, the system can detect if my head is tilted downward, helping determine whether I am distracted.
+
+Flowcus uses Google Mediapipe for pose estimation, the documentation for which can be found [here](https://ai.google.dev/edge/mediapipe/solutions/guide)
+
+
