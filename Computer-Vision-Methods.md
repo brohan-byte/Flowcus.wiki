@@ -11,7 +11,7 @@ In our project, gaze tracking plays a crucial role in several ways:
 
 ![heat map](https://measuringu.com/images/heat-map-et.jpg)
 
-This project uses the GazeCloud API, the documentation for which can be found [here](https://gazerecorder.com/gazecloudapi/)
+This project uses the Google MediaPipe Iris for gaze estimation, the documentation for which can be found [here](https://research.google/blog/mediapipe-iris-real-time-iris-tracking-depth-estimation/)
 
 
 
@@ -62,6 +62,6 @@ By tracking the location of the user's hand relative to the phone or notebook, o
 
 <img width="622" alt="image" src="https://github.com/user-attachments/assets/10726bb2-6dfc-4b5f-9bdc-8b18d81f9979" />
 
-For Flowcus, we'll be using the TensorFlow Object Detection API, the documentation for which can be found [here](https://github.com/tensorflow/models/blob/master/research/object_detection/README.md)
+For Flowcus, we'll be using the RoboFlow Object Detection API where the model is trained on the COCO dataset, the documentation for which can be found [here](https://universe.roboflow.com/microsoft/coco/model/3)
 
 
